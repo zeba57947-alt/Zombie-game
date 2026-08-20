@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper">
+
+    <div class="top-bar">
+        <div>❤️ <span id="health">100</span></div>
+        <div>🏆 <span id="score">0</span></div>
+        <div>LEVEL <span id="level">1</span></div>
+        <button id="pauseBtn">⏸</button>
+    </div>
+
+    <div id="game">
+
+        <div id="player">🧍</div>
+
+        <div id="crosshair">+</div>
+
+        <div id="startScreen" class="screen">
+            <h1>🧟 ZOMBIE SURVIVAL</h1>
+            <p>Survive as long as you can!</p>
+            <button id="startBtn">START GAME</button>
+            <small>Move: WASD / Arrow Keys • Shoot: Mouse / Tap</small>
+        </div>
+
+        <div id="pauseScreen" class="screen hidden">
+            <h1>⏸ PAUSED</h1>
+            <button id="resumeBtn">▶ RESUME</button>
+        </div>
+
+        <div id="gameOver" class="screen hidden">
+            <h1>💀 GAME OVER</h1>
+            <p>Score: <b id="finalScore">0</b></p>
+            <p>Level: <b id="finalLevel">1</b></p>
+            <button id="restartBtn">🔄 PLAY AGAIN</button>
+        </div>
+
+    </div>
+
+    <div class="mobile-controls">
+        <button id="up">⬆️</button>
+        <div>
+            <button id="left">⬅️</button>
+            <button id="down">⬇️</button>
+            <button id="right">➡️</button>
+        </div>
+    </div>
+
+    <p class="help">Move with WASD / Arrow Keys • Aim and click to shoot</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
